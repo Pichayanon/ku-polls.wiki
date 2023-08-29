@@ -39,8 +39,9 @@ Iteration | Features
 
  Iteration | Milestone 
 :-: | --
-1 | Application displays a list of active polls and allows voting on each poll.
-  | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.
+1 | The web app display list of available poll questions and allows users to vote on them.
+  | Voting results will not be lost even if the web app is restarted.
+  | The web app displays the number of votes for each poll question.
 
 ## Technology and Tools
 
