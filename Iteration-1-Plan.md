@@ -11,8 +11,8 @@ The web app that displays poll questions and allows users to vote. Voting result
 
 ## Milestone
 1. The web app display list of available poll questions and allows users to vote on them.
-2. Voting results will not be lost even if the web app is restarted.
-3. The web app displays the number of votes for each poll question.
+2. The web app displays the number of votes for each poll question.
+3. Voting results will not be lost even if the web app is restarted.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Pichayanon/projects/1).
