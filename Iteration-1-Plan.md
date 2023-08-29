@@ -15,4 +15,4 @@ The web app that displays poll questions and allows users to vote. Voting result
 3. The web app displays the  number of votes for each poll question.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1]().
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Pichayanon/projects/1).
