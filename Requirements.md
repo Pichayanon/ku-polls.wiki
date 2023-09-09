@@ -5,3 +5,4 @@
 5. Administrators can add or edit poll questions and choices.
 6. Users can only vote when the poll is open.
 7. User can view result without voting.
+8. Can navigate to different pages more easily.
