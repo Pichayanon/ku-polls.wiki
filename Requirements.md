@@ -3,3 +3,5 @@
 3. User can view the number of votes for each choice in the poll question.
 4. The poll questions and responses are saved to the database.
 5. Administrators can add or edit poll questions and choices.
+6. Users can only vote when the poll is open.
+7. User can view result without voting.
