@@ -43,7 +43,8 @@ Iteration | Features
   | The web app displays the number of votes for each poll question.
   | Voting results will not be lost even if the web app is restarted.
 2 | A poll question has an end date.
-  | User can view the results without voting.
+  | User can view the results without voting.
+
 
 ## Technology and Tools
 
