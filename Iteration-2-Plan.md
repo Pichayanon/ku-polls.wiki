@@ -10,7 +10,6 @@ In this iteration, the goals include add an end date feature for polls, improve 
 6. If a visitor enters the URL of an unpublished poll, they are redirected to the polls list page.
 7. Sensitive configuration data is separated from code.
 8. Automatic running of unit tests.
-9. Automatic code coverage to measure how well unit tests cover the code.
 
 
 ## Milestone
