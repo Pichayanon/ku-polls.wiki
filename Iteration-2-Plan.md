@@ -1,5 +1,5 @@
 ## Goal
-In this iteration, the goals include add an end date feature for polls, improve the navigation and page layout, implementing useful methods so that views can query a poll using methods instead of testing attributes directly.
+In this iteration, the goals include add an end date feature for polls, improve the navigation and page layout, implementing useful methods so that views can query a poll using methods instead of testing attributes directly, externalize data for security, and implementing automate running of tests.
 
 ## Features
 1. A poll question has an end date. Voting is not allowed after the end date.
