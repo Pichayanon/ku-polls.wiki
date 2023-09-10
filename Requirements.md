@@ -6,3 +6,4 @@
 6. Users can only vote when the poll is open.
 7. User can view result without voting.
 8. User can navigate to different pages more easily.
+9. Sensitive configuration data are externalized.
