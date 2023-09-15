@@ -7,3 +7,6 @@
 7. User can view result without voting.
 8. User can navigate to different pages more easily.
 9. Sensitive configuration data are externalized.
+10. Add authentication in order to vote.
+11. User can see previously selected votes and can change them.
+12. User gets only 1 vote per poll question.
