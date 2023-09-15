@@ -17,4 +17,4 @@ The objective of this iteration is add authentication in web application,
 2. A visitor must authenticate before submit vote or change old vote.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Pichayanon/projects/1/views/2).
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Pichayanon/projects/1/views/3).
