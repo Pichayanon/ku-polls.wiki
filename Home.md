@@ -3,6 +3,7 @@ KU Polls Project documents.
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
+* [[Domain Model]]
 
 Iteration Plan.
 
