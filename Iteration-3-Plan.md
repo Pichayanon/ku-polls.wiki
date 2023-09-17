@@ -1,5 +1,5 @@
 ## Goal
-In this iteration, the goals include added authentication, requiring visitors to log in before voting, allowing users to view their old votes and change them , and added link for login or logout in all web page.
+In this iteration, the goals include add authentication, requiring visitors to log in before voting, allow users to view their old votes and change them , and add link for login or logout in all web page.
 
 ## Features
 1. A visitor must authenticate in order to submit a vote or change previously selected vote.
