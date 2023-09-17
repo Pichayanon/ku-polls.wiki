@@ -1,6 +1,6 @@
 ## UML class diagram
 
-<img width="760" alt="UML class diagram" src="https://github.com/Pichayanon/ku-polls/assets/115008962/7c8f4e11-ba74-4eb7-b805-b6c8f56d044a">
+<img width="993" alt="UML class diagram" src="https://github.com/Pichayanon/ku-polls/assets/115008962/8cf97fb2-4bfc-4683-a6c8-61ffbad90bbb">
 
 ## Explanation
 When users vote in poll questions. Vote model will record the choice and user.
@@ -13,7 +13,7 @@ When users vote in poll questions. Vote model will record the choice and user.
 
 ```Vote``` : Represent vote that records choice and user.
 
-## Relation
+## Relationship
 
 A ```Question``` can have many ```Choice```.
 
