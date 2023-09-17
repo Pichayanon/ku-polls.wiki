@@ -7,7 +7,7 @@ When users vote in poll questions. Vote model will record the choice and user.
 
 ```User``` : Represent user.
 
-```Question``` : Represents a question in the poll.
+```Question``` : Represents a question in the poll question.
 
 ```Choice``` : Represents a choice in the poll question.
 
