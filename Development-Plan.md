@@ -44,6 +44,8 @@ Iteration | Features
   | Voting results will not be lost even if the web app is restarted.
 2 | A poll question has an end date.
   | User can view the results without voting.
+3 | A visitor can login and logout.
+  | A visitor must authenticate before submit vote or change previously selected vote.
 
 
 ## Technology and Tools
