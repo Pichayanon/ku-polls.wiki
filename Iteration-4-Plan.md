@@ -3,7 +3,7 @@ In this iteration, the goals include make a good quality app that others can ins
 
 ## Features
 1. User can view all published poll question
-
+2. How to run and instructions are added.
 
 ## Milestone
 1. Web application show all published poll question.
