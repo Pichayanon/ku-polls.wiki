@@ -46,6 +46,8 @@ Iteration | Features
   | User can view the results without voting.
 3 | A visitor can login and logout.
   | A visitor must authenticate before submit vote or change previously selected vote.
+4 | Web application show all published poll question.
+  | How to install and run instruction are added.
 
 
 ## Technology and Tools
